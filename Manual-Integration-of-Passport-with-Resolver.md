@@ -45,7 +45,7 @@ curl --location 'http://localhost/resolver' \
 5. Language (in which the information is authored in)
 6. Context (which in Community Edition can be any appropriate data value - in GS1 GO  Resolver this is 'territory' such as 'FR' for France)
 7. MimeType or MediaType (how the information is formatted. e.g. 'text/html', 'application/json', using 'application/json' in this case)
-8. Target URL is link to passport
+8. Target URL (link to the passport)
 
 ## Reference: 
 - [GS1 Resolver CE's API documentation](https://documenter.getpostman.com/view/10078469/TVejgpjz)
