@@ -5,13 +5,8 @@ The restoring SQL server database is a process of copying the snapshot of the st
 - An AWS account with the necessary permissions and set up credentials for use with Pulumi.
 - Docker machine installed and started on Mac.
 # Restore SQL Server Database
-1. Setup environment variables:
-- Copy the example environment variables file and update the values.
-    ```bash
-    cp ./infrastructure/.env.example ./infrastructure/.env
-    ```
-- Update the DB_INSTANCE_IDENTIFIER with the current time that will trigger the restore process. For example, `DB_INSTANCE_IDENTIFIER=agtrace-sql-server-27-03-2024-14-27`.
-2. Check out the branch:
+
+1. Check out the branch:
     ```bash
     # Clone the repository (If you have not cloned the repository yet)
     git clone git@github.com:gs-gs/GS1_DigitalLink_Resolver_CE.git
@@ -21,6 +16,14 @@ The restoring SQL server database is a process of copying the snapshot of the st
     git switch deploy
     git pull origin deploy
     ```
+
+2. Setup environment variables:
+- Copy the example environment variables file and update the values.
+    ```bash
+    cp ./infrastructure/.env.example ./infrastructure/.env
+    ```
+- Update the DB_INSTANCE_IDENTIFIER with the current time that will trigger the restore process. For example, `DB_INSTANCE_IDENTIFIER=agtrace-sql-server-27-03-2024-14-27`.
+
 3. Run the Pulumi program:
     ```bash
     # Navigate to the infrastructure directory
