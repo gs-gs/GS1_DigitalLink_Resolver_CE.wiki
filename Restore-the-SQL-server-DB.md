@@ -22,6 +22,7 @@ The restoring SQL server database is a process of copying the snapshot of the st
     ```bash
     cp ./infrastructure/.env.example ./infrastructure/.env
     ```
+- Replace the value from https://github.com/gs-gs/fa-ag-trace/wiki/DLR's-variables.
 - Update the DB_INSTANCE_IDENTIFIER with the current time that will trigger the restore process. For example, `DB_INSTANCE_IDENTIFIER=agtrace-sql-server-27-03-2024-14-27`.
 
 3. Run the Pulumi program:
