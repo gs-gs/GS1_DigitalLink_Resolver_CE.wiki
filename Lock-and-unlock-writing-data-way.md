@@ -2,6 +2,7 @@
 When the data is set up successfully on the server, we do not want to lose it by accident or by mistake of the someone who updates the data by testing the code. So, we need to lock the data to prevent the data from being updated by mistake. In this notebook, I will show you how to lock and unlock the data using the SQL command.
 
 # Connection to the database
+The credential is in https://github.com/gs-gs/fa-ag-trace/wiki/DLR's-variables
 
 # How to lock/unlock the data
 To lock or unlock the data, first, you need to connect to the database. Then you can use the SQL command to lock or unlock the data.
